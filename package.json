@@ -72,6 +72,6 @@
     "minimatch": "eslint・@eslint/config-array・@typescript-eslint/typescript-estree が求める minimatch 10 系には脆弱性（GHSA-g3hv-75wg-m249）があり、直っているのは 11.0.1 以降だけなので、11 系に置き換える。ESLint が使う API は 11 系にもあり、検査するファイルとルールは変わらない。FIXME: ESLint 側が minimatch 11 系を受け付けたら overrides を消す（eslint/eslint#21463）。`npm view eslint dependencies.minimatch` で確かめる。"
   },
   "overrides": {
-    "minimatch": "^11.0.3"
+    "minimatch": "^11.0.12"
   }
 }
